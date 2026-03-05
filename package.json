@@ -1,0 +1,16 @@
+{
+  "name": "8-march-gifts",
+  "version": "1.0.0",
+  "description": "Сайт с подарками на 8 Марта",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["8march", "gifts", "праздник"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
